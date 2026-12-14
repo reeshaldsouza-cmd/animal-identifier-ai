@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Animal Identifier AI</string>
+    <string name="app_subtitle">Discover the animal world with AI</string>
+    <string name="home_badge_field_guide">AI Wildlife Field Guide</string>
+    <string name="home_hero_cd">Botanical illustration of a red fox, hummingbird, fawn, and tree frog among green leaves</string>
+    <string name="home_upload_card_title">Upload an Animal Image</string>
+    <string name="home_upload_card_body">Select a JPG, JPEG, or PNG image file, paste an image link, or take a photo. Preview your image below and tap Analyse Animal to identify it with Gemini AI.</string>
+    <string name="action_upload_photo">Choose Image (JPG, PNG)</string>
+    <string name="action_take_photo">Take a Photo</string>
+    <string name="action_analyse_animal">Analyse Animal</string>
+    <string name="action_change_image">Change Image</string>
+    <string name="action_load_url">Load</string>
+    <string name="preview_section_title">Selected Image Preview</string>
+    <string name="preview_image_cd">Preview of the selected animal image ready to analyse</string>
+    <string name="preview_ready_badge">Ready to Analyse</string>
+    <string name="url_input_label">Or paste a JPG / PNG image link</string>
+    <string name="url_input_placeholder">https://example.com/animal.jpg</string>
+    <string name="url_loading_label">Loading image preview…</string>
+    <string name="action_identify_another">Identify Another Animal</string>
+    <string name="action_try_again">Try Again</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back_home">Back to Home</string>
+    <string name="feature_chip_species">Species &amp; Breed</string>
+    <string name="feature_chip_habitat">Habitat</string>
+    <string name="feature_chip_diet">Food Habits</string>
+    <string name="feature_chip_facts">Fun Facts</string>
+    <string name="error_unsupported_format">Please select a JPG, JPEG, or PNG image file.</string>
+    <string name="error_invalid_url">Please enter a valid http:// or https:// image link.</string>
+    <string name="error_url_load_failed">Could not load an image from that link. Make sure it points directly to a JPG or PNG image.</string>
+
+    <string name="analyzing_title">Analyzing your photo…</string>
+    <string name="analyzing_subtitle">Gemini AI is studying features, species, habitat, and food habits.</string>
+    <string name="analyzing_photo_cd">Uploaded photo being analyzed by Gemini AI</string>
+
+    <string name="result_photo_cd">Identified animal photo</string>
+    <string name="result_species_label">Scientific Species</string>
+    <string name="result_breed_title">Breed Information</string>
+    <string name="result_breed_confirmed_badge">Identified</string>
+    <string name="result_breed_uncertain_badge">Uncertain / N/A</string>
+    <string name="result_breed_not_confirmed">Breed not confirmed</string>
+    <string name="result_breed_default_note">The exact breed could not be determined with certainty, or breed classification does not apply to this species.</string>
+    <string name="result_habitat_title">Natural Habitat</string>
+    <string name="result_food_habits_title">Food Habits</string>
+    <string name="result_facts_title">Interesting Facts</string>
+
+    <string name="not_animal_title">No Animal Spotted</string>
+    <string name="not_animal_illustration_cd">Botanical magnifying glass illustration over green leaves and paw prints</string>
+    <string name="not_animal_default_message">We could not find an animal in this photo. Please try uploading a clear, well-lit image where the animal is visible.</string>
+    <string name="not_animal_tip_title">Tips for better results</string>
+    <string name="not_animal_tip_1">Make sure the animal is clearly visible and in focus.</string>
+    <string name="not_animal_tip_2">Avoid heavy shadows, distant silhouettes, or cluttered backgrounds.</string>
+
+    <string name="error_title">Analysis Could Not Complete</string>
+    <string name="error_image_load_failed">Could not read the selected photo. Please try choosing another image.</string>
+    <string name="error_camera_unavailable">No camera app is available on this device. Please use Upload Animal Photo instead.</string>
+    <string name="error_timeout">Analysis timed out. Please check your connection and try again.</string>
+    <string name="error_empty_response">Gemini AI returned an empty response. Please try again.</string>
+    <string name="error_generic">Something went wrong while analyzing the photo. Please try again.</string>
+</resources>

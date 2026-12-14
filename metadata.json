@@ -1,0 +1,6 @@
+{
+  "name": "Animal Identifier AI",
+  "description": "Discover the animal world with AI. Upload an animal photo to identify species, breed, habitat, diet, and fascinating facts with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
