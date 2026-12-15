@@ -25,7 +25,7 @@ The objective of this project is to explore practical applications of Artificial
 
 👩‍💻 Developer
 
-Reeshal D'Souza
+Reeshal D Souza
 
 BCA – Artificial Intelligence and Machine Learning
 
